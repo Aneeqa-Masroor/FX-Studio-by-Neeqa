@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+
+/* index.css */
+/* index.css - Updated with better z-index management */
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap');
+
+* {
+  font-family: 'Inter', sans-serif;
+  font-family: "McLaren", sans-serif;
+}
+
+.logo {
+  font-family: "McLaren", sans-serif;
+}
+
+
+body {
+  background: radial-gradient(circle at 20% 30%, #0B0F1A, #03050A);
+  min-height: 100vh;
+  margin: 0;
+}
+
+.glass-card {
+  background: rgba(15, 20, 30, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 215, 0, 0.15);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.gold-glow {
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #248277 0%, #036666 100%);
+  transition: all 0.2s ease;
+}
+
+.btn-gold:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.35);
+}
+
+.btn-gold:active {
+  transform: scale(0.98);
+}
+
+.ticker-scroll {
+  animation: scrollTicker 30s linear infinite;
+  display: inline-flex;
+  white-space: nowrap;
+}
+
+.ticker-container:hover .ticker-scroll {
+  animation-play-state: paused;
+}
+
+@keyframes scrollTicker {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.4);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.6);
+}
+
+/* Number input styling */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  opacity: 0.4;
+}
+
+input[type="number"]:focus::-webkit-inner-spin-button,
+input[type="number"]:focus::-webkit-outer-spin-button {
+  opacity: 0.8;
+}
